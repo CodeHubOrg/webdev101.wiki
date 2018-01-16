@@ -8,8 +8,8 @@
 [Team Treehouse](https://teamtreehouse.com/) (not free)
 
 ## Practice Coding Skills
-[Codewars](https://www.codewars.com)
-[exercism.io](http://exercism.io/) 
+[Codewars](https://www.codewars.com)     
+[exercism.io](http://exercism.io/)
 
 ## Documentation
 [Mozilla Developer Network](https://developer.mozilla.org/en-US/)      
