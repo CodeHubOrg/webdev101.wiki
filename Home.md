@@ -4,7 +4,7 @@
 [Eloquent JavaScript](https://eloquentjavascript.net/) new edition will be out soon!
 
 ## Web Dev Curriculum
-[Free Code Camp](https://www.freecodecamp.org)
+[Free Code Camp](https://www.freecodecamp.org)        
 [Team Treehouse](https://teamtreehouse.com/) (not free)
 
 ## Practice Coding Skills
