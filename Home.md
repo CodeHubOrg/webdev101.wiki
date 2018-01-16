@@ -3,5 +3,12 @@
 ## JavaScript
 [Eloquent JavaScript](https://eloquentjavascript.net/) new edition will be out soon!
 
+## Web Dev Curriculum
+[Free Code Camp](https://www.freecodecamp.org)
+[Team Treehouse](https://teamtreehouse.com/) (not free)
+
 ## Practice Coding Skills
 [Codewars](https://www.codewars.com)
+
+## Motivation / Challenge
+[Code Newbie Challenges 2018](http://2018.codenewbie.org/) Sign up by 22 jan, select from 'start coding','code more','blog more','get a job'
